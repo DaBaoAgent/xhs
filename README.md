@@ -1,3 +1,11 @@
+<!-- README-PROMO:START -->
+<p align="center">
+  <img src="assets/readme/hero.webp" alt="XHS：小红书图文生成技能" width="100%" />
+  <img src="assets/readme/workflow.webp" alt="XHS 工作流：读取资料、上传白底图、选择风格、生成五图、配文归档" width="100%" />
+  <img src="assets/readme/beginner.webp" alt="XHS 新手上手：选产品、选风格、一键成稿" width="100%" />
+</p>
+<!-- README-PROMO:END -->
+
 # xhs · 佳康顺小红书图文生成技能
 
 > 基于产品白底参考图，一键生成5张3:4高清种草图 + 500字内爆款配文，三套视觉语言轮换，篇篇有新意。
